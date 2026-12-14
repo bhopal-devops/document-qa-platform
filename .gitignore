@@ -3,3 +3,7 @@
 __pycache__/
 output/
 samples/
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
