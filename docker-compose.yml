@@ -5,3 +5,9 @@ services:
       - "8000:8000"
     environment:
       - PORT=8000
+    
+
+  floci:
+    image: floci/floci:latest
+    ports:
+      - "4566:4566"
